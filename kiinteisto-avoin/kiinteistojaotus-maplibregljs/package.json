@@ -1,6 +1,6 @@
 {
   "name": "kiinteistojaotus-maplibregljs",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "source": "index.html",
   "browserslist": "> 0.5%, last 2 versions, not dead",
   "scripts": {
@@ -9,9 +9,9 @@
     "serve": "vite preview"
   },
   "dependencies": {
-    "maplibre-gl": "6.8.0"
+    "maplibre-gl": "6.19.0"
   },
   "devDependencies": {
-   "vite": "8.2.2"
+   "vite": "8.3.8"
   }
 }
